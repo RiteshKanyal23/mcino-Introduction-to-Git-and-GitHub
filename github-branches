@@ -1,0 +1,8 @@
+git branch -a -vv
+  bug-fix-typo                4e8757a [origin/bug-fix-typo] Fix typo: add missing colon to Output label
+* main                        d69e64e [origin/main] Add bug-fix-revert with curl command verifying pull request
+  remotes/origin/HEAD         -> origin/main
+  remotes/origin/bug-fix-typo 4e8757a Fix typo: add missing colon to Output label
+  remotes/origin/main         d69e64e Add bug-fix-revert with curl command verifying pull request
+  remotes/upstream/HEAD       -> upstream/main
+  remotes/upstream/main       ad95b0a Create close_pr.yml
